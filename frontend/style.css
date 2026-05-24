@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+form {
+  background: white;
+  padding: 30px;
+  width: 300px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: gold;
+  color: black;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+nav {
+  margin-bottom: 30px;
+}
+
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: gold;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav a:hover {
+  color: #005fa3;
+}
+.hero {
+  background-image: url("hotel.jpg");
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.room-card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+.overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 50px;
+  border-radius: 10px;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  color: gold;
+}
+
+.overlay p {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: white;
+}
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 5px;
+}
