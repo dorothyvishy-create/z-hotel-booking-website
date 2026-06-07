@@ -1,2 +1,9 @@
 node_modules/
-frontend/*_files/
+backend/node_modules/
+
+*.pptx
+*.mp4
+*.pdf
+
+*invoice*
+~$*

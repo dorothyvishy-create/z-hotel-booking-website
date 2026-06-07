@@ -17,12 +17,27 @@
   <h1>Hotel Room Booking</h1>
 
   <form id="bookingForm">
-    <input type="text" id="name" placeholder="Your Name" required>
+  <input type="text" id="name" placeholder="Your Name" required>
 
-    <input type="text" id="room" placeholder="Room Type" required>
+  <select id="room" required>
+    <option value="">Select Room Type</option>
+    <option value="Single Room">Single Room</option>
+    <option value="Double Room">Double Room</option>
+    <option value="Luxury Suite">Luxury Suite</option>
+  </select>
 
-    <button type="submit">Book Now</button>
-  </form>
+  <select id="roomNumber" required>
+    <option value="">Select Room Number</option> 
+    <option value="S101">S101 - Single Room</option>
+    <option value="S102">S102 - Single Room</option>
+    <option value="D201">D201 - Double Room</option>
+    <option value="D202">D202 - Double Room</option>
+    <option value="L301">L301 - Luxury Suite</option>
+    <option value="L302">L302 - Luxury Suite</option>
+  </select>
+
+  <button type="submit">Book Now</button>
+</form>
 
   <script src="script.js"></script>
 

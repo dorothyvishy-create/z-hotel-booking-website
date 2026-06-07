@@ -100,3 +100,70 @@ footer {
 footer p {
   margin: 5px;
 }
+
+
+/* Booking form dropdown styling */
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: white;
+}
+
+/* Make all images responsive */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Homepage responsive image section */
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Make homepage content responsive */
+.overlay {
+  max-width: 90%;
+  text-align: center;
+}
+
+/* Mobile and smaller screen design */
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+
+  .overlay h1 {
+    font-size: 36px;
+  }
+
+  .overlay p {
+    font-size: 18px;
+  }
+
+  form {
+    width: 90%;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .room-card {
+    width: 90%;
+  }
+}
