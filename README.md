@@ -25,3 +25,4 @@
 9. Open index.html in a web browser.
 
 10. The website will open and users can navigate between Home, Rooms, Booking, and Contact pages.
+11. 11. Users can navigate between the Home, Rooms, Booking and Contact pages through the navigation menu.       
